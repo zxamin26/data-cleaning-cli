@@ -131,9 +131,11 @@ Approximately:
 
 Processing time:
 
-**~18 seconds**
+**~19.5 seconds**
 
 The test included data-cleaning operations and validation against deliberately problematic data.
+
+![Data Cleaning Result Demo](assets/demo-result.png)
 
 ---
 
