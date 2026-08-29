@@ -4,6 +4,8 @@ A Python command-line tool for cleaning, validating, transforming, merging, and 
 
 Built with **Python, pandas, openpyxl, and Rich**.
 
+![Data Cleaning CLI Help](assets/cli-help.png)
+
 ---
 
 ## Overview
