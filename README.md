@@ -135,7 +135,19 @@ Processing time:
 
 The test included data-cleaning operations and validation against deliberately problematic data.
 
-![Data Cleaning Result Demo](assets/demo-result.png)
+---
+
+## Example Run
+
+The following screenshots show a complete cleaning workflow.
+
+**1. Configure and start the cleaning job**
+
+![Cleaning workflow](assets/cli-interact.png)
+
+**2. Processing completed**
+
+![Final results](assets/demo-result.png)
 
 ---
 
