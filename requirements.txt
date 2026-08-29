@@ -1,0 +1,17 @@
+discord.py
+python-telegram-bot
+pandas
+openpyxl
+xlrd
+Pillow
+pytesseract
+rich
+
+# Optional: speeds up 'dedupe-check' and 'consolidate'. If not installed,
+# cleaner.py automatically falls back to the stdlib difflib module instead
+# (slower on large files, but no functionality is lost).
+rapidfuzz
+
+# Optional: needed for 'clean' to export a PDF report. If not installed,
+# the CLI automatically falls back to a Markdown report instead.
+fpdf2
